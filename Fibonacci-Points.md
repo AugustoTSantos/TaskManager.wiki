@@ -1,0 +1,2 @@
+### How it's been used.
+All epics and theirs tasks got points, the way I adapt this system is to determine what needs to be done frist, if a task or epic has more points than other it's because nivel of importance or is a requesite for others tasks 
